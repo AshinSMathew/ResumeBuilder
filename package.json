@@ -56,7 +56,7 @@
     "jsonwebtoken": "^9.0.2",
     "jspdf": "^3.0.1",
     "lucide-react": "^0.454.0",
-    "next": "^14.2.24",
+    "next": "14.2.35",
     "next-themes": "^0.4.4",
     "nodemailer": "latest",
     "pdfkit": "^0.17.0",
